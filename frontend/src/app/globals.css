@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface-rgb: 255 255 255;
+  --surface-2-rgb: 245 245 247;
+  --border-rgb: 228 228 231;
+  --ink-rgb: 24 24 27;
+  --muted-rgb: 113 113 122;
+
+  --accent-rgb: 37 99 235;
+  --accent-fg-rgb: 255 255 255;
+}
+
+.dark {
+  --surface-rgb: 24 24 27;
+  --surface-2-rgb: 32 32 36;
+  --border-rgb: 63 63 70;
+  --ink-rgb: 244 244 245;
+  --muted-rgb: 161 161 170;
+}
+
+[data-accent='amber'] { --accent-rgb: 217 119 6; }
+[data-accent='blue'] { --accent-rgb: 37 99 235; }
+[data-accent='pink'] { --accent-rgb: 236 72 153; }
+[data-accent='rose'] { --accent-rgb: 244 63 94; }
+[data-accent='emerald'] { --accent-rgb: 16 185 129; }
+[data-accent='black'] { --accent-rgb: 24 24 27; }
+
+body {
+  background-color: rgb(var(--surface-2-rgb));
+  color: rgb(var(--ink-rgb));
+}
+
+* {
+  border-color: rgb(var(--border-rgb));
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--border-rgb));
+  border-radius: 999px;
+}
