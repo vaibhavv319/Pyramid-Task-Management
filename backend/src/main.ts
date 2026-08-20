@@ -6,7 +6,7 @@ async function bootstrap() {
 
   app.enableCors({
     origin: [
-      "https://pyramid-task-management-frontend.onrender.com",
+      "https://pyramid-task.onrender.com",
       "http://localhost:3000"
     ],
     methods: "GET,HEAD,PUT,PATCH,POST,DELETE",
